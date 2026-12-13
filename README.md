@@ -33,3 +33,6 @@ The proposed pay-per-event price is $0.003 per document when enabled. Local and 
 Use Python 3.12 in a virtual environment. Run `pip install -r requirements.txt pytest` and `python -m pytest -q`. For a live local run, save the JSON input as `storage/key_value_stores/default/INPUT.json` and run `python -m src.main`. Read the rows in `storage/datasets/default/`.
 
 MIT license applies to the code. This project is independent of the US government.
+
+
+Project site: https://rxlee123.github.io/
