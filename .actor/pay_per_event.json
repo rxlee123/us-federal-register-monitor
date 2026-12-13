@@ -1,0 +1,12 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "pricingPerEvent": {
+    "actorChargeEvents": {
+      "document-fetched": {
+        "eventTitle": "Document fetched",
+        "eventDescription": "One unique Federal Register document returned in the dataset.",
+        "eventPriceUsd": 0.003
+      }
+    }
+  }
+}

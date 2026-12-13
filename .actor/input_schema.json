@@ -1,0 +1,87 @@
+{
+  "title": "US Federal Register & Rulemaking Monitor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "type": "string",
+      "title": "Search terms",
+      "description": "Full-text search. Leave blank for all documents.",
+      "editor": "textfield"
+    },
+    "agencies": {
+      "type": "array",
+      "title": "Agency slugs",
+      "description": "Examples include securities-and-exchange-commission, environmental-protection-agency and food-and-drug-administration.",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      }
+    },
+    "documentTypes": {
+      "type": "array",
+      "title": "Document types",
+      "description": "Choose rules, proposed rules, notices or presidential documents.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "RULE",
+          "PRORULE",
+          "NOTICE",
+          "PRESDOCU"
+        ]
+      },
+      "default": [
+        "RULE",
+        "PRORULE",
+        "NOTICE",
+        "PRESDOCU"
+      ]
+    },
+    "publishedAfter": {
+      "type": "string",
+      "title": "Published on or after",
+      "description": "Inclusive date in YYYY-MM-DD format.",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "publishedBefore": {
+      "type": "string",
+      "title": "Published on or before",
+      "description": "Inclusive date in YYYY-MM-DD format.",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "commentOpenOnly": {
+      "type": "boolean",
+      "title": "Open comments only",
+      "description": "Keep documents with a comment deadline today or later in US Eastern time.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "significantOnly": {
+      "type": "boolean",
+      "title": "Significant documents only",
+      "description": "Use the Federal Register EO 12866 significance flag. It covers more than economic significance.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "includeFullDetails": {
+      "type": "boolean",
+      "title": "Include full details",
+      "description": "Fetch each document for CFR references, docket IDs, RINs, comment links and effective dates.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxResults": {
+      "type": "integer",
+      "title": "Maximum documents",
+      "description": "Return up to 500 distinct documents, newest first.",
+      "editor": "number",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

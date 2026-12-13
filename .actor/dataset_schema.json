@@ -1,0 +1,97 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "documents": {
+      "title": "Federal Register documents",
+      "transformation": {
+        "fields": [
+          "documentNumber",
+          "title",
+          "type",
+          "agencies",
+          "publishedOn",
+          "commentsCloseOn",
+          "effectiveOn",
+          "significant",
+          "docketIds",
+          "regulationIdNumbers",
+          "cfrReferences",
+          "htmlUrl",
+          "pdfUrl",
+          "commentUrl",
+          "abstract",
+          "detailAvailable"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "documentNumber": {
+            "label": "documentNumber",
+            "format": "text"
+          },
+          "title": {
+            "label": "title",
+            "format": "text"
+          },
+          "type": {
+            "label": "type",
+            "format": "text"
+          },
+          "agencies": {
+            "label": "agencies",
+            "format": "text"
+          },
+          "publishedOn": {
+            "label": "publishedOn",
+            "format": "text"
+          },
+          "commentsCloseOn": {
+            "label": "commentsCloseOn",
+            "format": "text"
+          },
+          "effectiveOn": {
+            "label": "effectiveOn",
+            "format": "text"
+          },
+          "significant": {
+            "label": "significant",
+            "format": "text"
+          },
+          "docketIds": {
+            "label": "docketIds",
+            "format": "text"
+          },
+          "regulationIdNumbers": {
+            "label": "regulationIdNumbers",
+            "format": "text"
+          },
+          "cfrReferences": {
+            "label": "cfrReferences",
+            "format": "text"
+          },
+          "htmlUrl": {
+            "label": "htmlUrl",
+            "format": "link"
+          },
+          "pdfUrl": {
+            "label": "pdfUrl",
+            "format": "link"
+          },
+          "commentUrl": {
+            "label": "commentUrl",
+            "format": "link"
+          },
+          "abstract": {
+            "label": "abstract",
+            "format": "text"
+          },
+          "detailAvailable": {
+            "label": "detailAvailable",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

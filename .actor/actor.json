@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "us-federal-register-monitor",
+  "title": "US Federal Register & Rulemaking Monitor",
+  "description": "Track US federal rules, proposals, notices and presidential documents. Export comment deadlines, CFR citations, docket IDs, RINs and source links for compliance and policy workflows.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
