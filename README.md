@@ -1,5 +1,7 @@
 # US Federal Register & Rulemaking Monitor
 
+**[Run Live on Apify Store](https://apify.com/rannyx/us-federal-register-monitor)**
+
 Find rules, proposed rules, notices and presidential documents through the [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). No Federal Register API key is needed.
 
 ## Example
@@ -26,7 +28,7 @@ Each dataset row contains `documentNumber`, `title`, `type`, `agencies`, `abstra
 
 Schedule repeated runs with Apify and use `documentNumber` as an upsert key in n8n or your own database. Results are newest first. Each run deduplicates its own rows. Verify legal deadlines and text with the official edition linked through `pdfUrl`.
 
-The proposed pay-per-event price is $0.003 per document when enabled. Local and non-PPE runs skip event charges.
+The Apify Store price is $0.003 per document (`document-fetched`). Local and non-PPE runs skip event charges.
 
 ## Development
 
