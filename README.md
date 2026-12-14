@@ -2,6 +2,7 @@
 
 **[Run Live on Apify Store](https://apify.com/rannyx/us-federal-register-monitor)**
 
+[apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
 Find rules, proposed rules, notices and presidential documents through the [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1). No Federal Register API key is needed.
 
 ## Example
@@ -38,6 +39,3 @@ MIT license applies to the code. This project is independent of the US governmen
 
 
 Project site: https://rxlee123.github.io/
-
-
-- Technical Gist #21: [apify_monitor_client.py](https://gist.github.com/rxlee123/dc73348be760a32b989b89b13afc5f38) — zero-dependency diff alerts for all five live monitors.
